@@ -1,0 +1,35 @@
+node_modules
+.DS_Store
+dist
+
+# Environment variables - NEVER commit these!
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+contracts/.env
+contracts/.env.local
+contracts/.env.production
+contracts/.env.staging
+
+# Private keys and sensitive data
+*.key
+*.pem
+secrets/
+deployments-*.json
+
+# Hardhat files
+cache/
+artifacts/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# Supabase
+supabase/.temp/
+supabase/.branches/
+supabase/logs/
+.supabase/
+.vercel

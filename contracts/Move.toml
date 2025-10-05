@@ -1,0 +1,30 @@
+[package]
+name = "Orbix-Polygon"
+version = "2.0.0"
+authors = ["Orbix Team"]
+description = "Orbix smart contracts migrated to Polygon network using Solidity"
+
+# This project has been migrated from Aptos Move to Polygon Solidity
+# The smart contracts are now located in the sources/ directory as .sol files
+# 
+# To use these contracts:
+# 1. Install dependencies: npm install
+# 2. Compile contracts: npx hardhat compile
+# 3. Run tests: npx hardhat test
+# 4. Deploy to Polygon: npx hardhat run scripts/deploy.js --network polygon
+#
+# Original Aptos configuration preserved for reference:
+
+[addresses]
+# Original Aptos address (deprecated)
+Orbix = "_"
+
+[dev-addresses]
+
+# Note: Dependencies below are for Move/Aptos (no longer used)
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "mainnet"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]

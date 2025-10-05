@@ -1,0 +1,122 @@
+2025-10-05T05:44:36.286Z INFO SharedStateManager initialized
+2025-10-05T05:44:36.287Z INFO Is remote: false
+2025-10-05T05:44:36.288Z INFO Starting Local. Installation path: c:\Users\Asus\Desktop\Kwala_Orbix-main\Kwala_Orbix-main
+2025-10-05T05:44:36.288Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-05T05:44:36.289Z INFO Installation path exists: c:\Users\Asus\Desktop\Kwala_Orbix-main\Kwala_Orbix-main
+2025-10-05T05:44:36.290Z INFO Initializing database with URL: file:c:\Users\Asus\Desktop\Kwala_Orbix-main\Kwala_Orbix-main\pythagora-core\data\database\pythagora.db
+2025-10-05T05:44:36.293Z INFO [c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13] Project root:
+2025-10-05T05:44:36.294Z INFO [c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\prisma\schema.prisma] Schema path:
+2025-10-05T05:44:36.294Z INFO [file:c:\Users\Asus\Desktop\Kwala_Orbix-main\Kwala_Orbix-main\pythagora-core\data\database\pythagora.db] Database URL:
+2025-10-05T05:44:36.295Z INFO [true] Schema exists:
+2025-10-05T05:44:36.295Z INFO Running prisma generate first...
+2025-10-05T05:44:39.330Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 360ms
+
+] Prisma generate result:
+2025-10-05T05:44:39.331Z INFO Running prisma db push to sync schema...
+2025-10-05T05:44:42.407Z INFO [Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:c:\Users\Asus\Desktop\Kwala_Orbix-main\Kwala_Orbix-main\pythagora-core\data\database\pythagora.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 331ms
+
+] Prisma db push result:
+2025-10-05T05:44:42.408Z INFO Database initialized successfully
+2025-10-05T05:44:42.912Z INFO [Migration] Checking for database migration...
+2025-10-05T05:44:43.914Z INFO [Migration] No migration needed
+2025-10-05T05:44:43.916Z INFO Starting right sidebar creation...
+2025-10-05T05:44:43.917Z INFO Initializing MainProvider...
+2025-10-05T05:44:43.918Z INFO Creating right panel...
+2025-10-05T05:44:43.918Z INFO Creating right panel...
+2025-10-05T05:44:43.919Z INFO Closing all existing tabs...
+2025-10-05T05:44:44.255Z INFO Right panel webview created
+2025-10-05T05:44:44.259Z INFO Right panel HTML set successfully
+2025-10-05T05:44:44.260Z INFO Right panel setup completed
+2025-10-05T05:44:44.261Z INFO Setting up right panel dependencies...
+2025-10-05T05:44:45.929Z INFO Right panel disposed, triggering cleanup...
+2025-10-05T05:44:45.930Z INFO Right panel disposed, cleaning up...
+2025-10-05T05:44:46.244Z ERROR Error setting up right panel dependencies: Error: Webview is disposed
+2025-10-05T05:44:46.247Z ERROR Error opening right sidebar
+Error: Webview is disposed
+Stack: Error: Webview is disposed
+    at FG.c (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:87628)
+    at FG.get webview [as webview] (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:86795)
+    at MainProvider.setupRightPanelDependencies (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\providers\MainProvider.js:558:75)
+    at MainProvider.createRightPanel (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\providers\MainProvider.js:538:13)
+    at openRightSidebarHandler (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\extension.js:173:13)
+    at CommandManager.executeCommand (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\managers\CommandManager.js:65:20)
+    at c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\managers\CommandManager.js:31:17
+    at Kb.h (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:41557)
+    at activate (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\extension.js:144:13)
+    at _b.n (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+    at _b.m (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+    at _b.l (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+Extra context: {
+  "message": "Webview is disposed"
+}
+2025-10-05T05:44:47.309Z INFO Starting right sidebar creation...
+2025-10-05T05:44:47.310Z INFO Initializing MainProvider...
+2025-10-05T05:44:47.310Z INFO Creating right panel...
+2025-10-05T05:44:47.311Z INFO Creating right panel...
+2025-10-05T05:44:47.311Z INFO Closing all existing tabs...
+2025-10-05T05:44:47.312Z INFO Right panel webview created
+2025-10-05T05:44:47.312Z INFO Right panel HTML set successfully
+2025-10-05T05:44:47.313Z INFO Right panel setup completed
+2025-10-05T05:44:47.314Z INFO Setting up right panel dependencies...
+2025-10-05T05:44:49.785Z INFO Right panel dependencies setup complete, waiting for ready signal...
+2025-10-05T05:44:49.870Z INFO MainProvider handleMessage {"command":"rightBarRendered","data":"","source":"right"}
+2025-10-05T05:44:49.870Z INFO Right panel setup completed successfully
+2025-10-05T05:44:49.871Z INFO Right panel created via MainProvider
+2025-10-05T05:44:49.872Z INFO Updating user profile...
+2025-10-05T05:44:49.872Z INFO Storing initial prompt...
+2025-10-05T05:44:49.873Z INFO No access token found when trying to fetch user profile
+2025-10-05T05:44:49.874Z INFO Tracing first panel open...
+2025-10-05T05:44:49.874Z INFO Right sidebar setup completed successfully
+2025-10-05T05:44:49.876Z INFO MainProvider handleMessage {"command":"updateUserProfile","data":"","source":"right"}
+2025-10-05T05:44:49.877Z INFO Routing updateUserProfile through new unified router from right
+2025-10-05T05:44:49.877Z INFO [Message Router] Routing updateUserProfile through unified router
+2025-10-05T05:44:49.878Z INFO No access token found when trying to fetch user profile
+2025-10-05T05:44:50.172Z INFO MainProvider handleMessage {"command":"coreExited","route":"broadcast"}
+2025-10-05T05:44:50.173Z INFO Routing coreExited through new unified router from unknown
+2025-10-05T05:44:50.174Z INFO [Message Router] Routing coreExited through unified router
+2025-10-05T05:44:50.175Z INFO Closing entire Pythagora extension...
+2025-10-05T05:44:50.176Z INFO Right panel disposed, triggering cleanup...
+2025-10-05T05:44:50.176Z INFO Right panel disposed, cleaning up...
+2025-10-05T05:44:50.213Z INFO Pythagora extension closed
+2025-10-05T05:44:51.279Z INFO MainProvider handleMessage {"command":"coreExited","route":"broadcast"}
+2025-10-05T05:44:51.279Z INFO Routing coreExited through new unified router from unknown
+2025-10-05T05:44:51.280Z INFO [Message Router] Routing coreExited through unified router
+2025-10-05T05:44:51.280Z INFO Closing entire Pythagora extension...
+2025-10-05T05:44:51.284Z INFO Pythagora extension closed
+2025-10-05T05:44:52.409Z INFO Closing entire Pythagora extension...
+2025-10-05T05:44:52.419Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new CR (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:115607)
+    at j4.U (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120217)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117711)
+    at Kb.g (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:41045)
+    at Kb.executeCommand (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:40549)
+    at Object.executeCommand (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:103656)
+    at closeEntirePythagoraExtension (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\extension.js:380:31)
+    at Object.deactivate (c:\Users\Asus\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\extension.js:290:15)
+    at aJ.eb (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11836)
+    at file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9986
+    at Array.map (<anonymous>)
+    at aJ.$ (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9974)
+    at aJ.terminate (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:10217)
+    at RP.terminate (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:914)
+    at bs (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:10410)
+    at MessagePortMain.<anonymous> (file:///c:/Users/Asus/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:6949)
+    at MessagePortMain.emit (node:events:518:28)
+    at MessagePortMain.emit (node:domain:489:12)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Object.topLevelDomainCallback (node:domain:161:15)
+    at Object.callbackTrampoline (node:internal/async_hooks:128:24)
+Extra context: {
+  "message": "Canceled"
+}
